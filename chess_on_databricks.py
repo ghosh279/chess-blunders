@@ -1,9 +1,8 @@
 # Databricks notebook source
 # MAGIC %md
-# MAGIC # Chess blunders
-# MAGIC
-# MAGIC Upload `moves.parquet` and `test_predictions.parquet` into a volume, then run this notebook.
-# MAGIC Free Edition cannot read a private S3 bucket, so the files go in the volume.
+# MAGIC chess blunders
+# MAGIC upload moves.parquet and test_predictions.parquet to the volume first
+# MAGIC free edition cant read a private s3 bucket
 
 # COMMAND ----------
 

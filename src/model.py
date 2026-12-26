@@ -31,9 +31,6 @@ AUDIT_N = 400  # 200 blunders + 200 not
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 
-# ---- scoring ----
-
-
 def split_by_game(x, y, groups, seed=SEED):
     # same game cant sit in train and test
     splitter = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=seed)
@@ -275,9 +272,6 @@ def main_train():
     (RESULTS / "metrics.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
     print("wrote", PRED_PATH)
     print("wrote", RESULTS / "metrics.json")
-
-
-# ---- gemini audit ----
 
 
 def prompt_hash(text):

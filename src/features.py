@@ -1,4 +1,4 @@
-# features known BEFORE the move
+# features known before the move
 # dont use current move time, eval after, the move, or result
 
 FEATURE_COLS = [
